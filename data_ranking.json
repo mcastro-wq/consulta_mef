@@ -1,16 +1,16 @@
 {
-  "ultima_actualizacion": "04/12/2026 19:38",
+  "ultima_actualizacion": "05/12/2026 10:14",
   "anio_fiscal": "2026",
   "data": [
     {
       "pliego": "MANCOMUNIDAD REGIONAL DE LOS ANDES",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 711339.0,
+      "pim": 720634.0,
       "certificado": 710865.0,
       "devengado": 702899.0,
-      "saldo": 8440.0,
-      "avance": 98.8
+      "saldo": 17735.0,
+      "avance": 97.5
     },
     {
       "pliego": "MANCOMUNIDAD REGIONAL HUANCAVELICA - ICA",
@@ -26,21 +26,31 @@
       "pliego": "JUNIN",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 1146508403.0,
-      "certificado": 1117231689.060001,
-      "devengado": 1073157269.8299999,
-      "saldo": 73351133.17000008,
-      "avance": 93.6
+      "pim": 1160688577.0,
+      "certificado": 1119037716.070001,
+      "devengado": 1074126143.75,
+      "saldo": 86562433.25,
+      "avance": 92.5
     },
     {
       "pliego": "LORETO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2973373380.0,
-      "certificado": 2903459469.3000374,
-      "devengado": 2729943305.6400323,
-      "saldo": 243430074.3599677,
-      "avance": 91.8
+      "certificado": 2909922277.410039,
+      "devengado": 2732388651.040033,
+      "saldo": 240984728.95996714,
+      "avance": 91.9
+    },
+    {
+      "pliego": "AMAZONAS",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 1282853335.0,
+      "certificado": 1263930472.5300012,
+      "devengado": 1167319318.5600028,
+      "saldo": 115534016.4399972,
+      "avance": 91.0
     },
     {
       "pliego": "MANCOMUNIDAD REGIONAL DE LOS ANDES",
@@ -53,123 +63,123 @@
       "avance": 91.0
     },
     {
-      "pliego": "AMAZONAS",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 1282124256.0,
-      "certificado": 1265836296.090001,
-      "devengado": 1165126692.630003,
-      "saldo": 116997563.36999702,
-      "avance": 90.9
-    },
-    {
       "pliego": "SAN MARTIN",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2105379186.0,
-      "certificado": 2065486153.4699986,
-      "devengado": 1880913667.790042,
-      "saldo": 224465518.20995808,
-      "avance": 89.3
-    },
-    {
-      "pliego": "AYACUCHO",
-      "tipo_id": 2,
-      "tipo_nombre": "PROYECTOS",
-      "pim": 885775713.0,
-      "certificado": 879052022.5500004,
-      "devengado": 788918700.4600006,
-      "saldo": 96857012.53999937,
-      "avance": 89.1
+      "certificado": 2075328654.4700005,
+      "devengado": 1885189861.6400409,
+      "saldo": 220189324.35995913,
+      "avance": 89.5
     },
     {
       "pliego": "ICA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2002350678.0,
-      "certificado": 1967880570.84,
-      "devengado": 1783778778.6200497,
-      "saldo": 218571899.37995028,
-      "avance": 89.1
+      "certificado": 1968632244.1900005,
+      "devengado": 1790366101.4800491,
+      "saldo": 211984576.51995087,
+      "avance": 89.4
     },
     {
-      "pliego": "CAJAMARCA",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 3439780206.0,
-      "certificado": 3355106148.2600007,
-      "devengado": 3050209525.1701035,
-      "saldo": 389570680.82989645,
-      "avance": 88.7
+      "pliego": "AMAZONAS",
+      "tipo_id": 2,
+      "tipo_nombre": "PROYECTOS",
+      "pim": 528226284.0,
+      "certificado": 522614317.97,
+      "devengado": 469418877.6399995,
+      "saldo": 58807406.36000049,
+      "avance": 88.9
     },
     {
       "pliego": "UCAYALI",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 1370466599.0,
-      "certificado": 1270919273.1900105,
-      "devengado": 1215134838.010008,
-      "saldo": 155331760.9899919,
-      "avance": 88.7
+      "certificado": 1276921087.5400107,
+      "devengado": 1218322913.180009,
+      "saldo": 152143685.8199911,
+      "avance": 88.9
     },
     {
       "pliego": "AREQUIPA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 948378137.0,
-      "certificado": 921849232.4500026,
-      "devengado": 840508783.1800036,
-      "saldo": 107869353.81999636,
-      "avance": 88.6
+      "certificado": 929760341.5600023,
+      "devengado": 842209738.8700037,
+      "saldo": 106168398.1299963,
+      "avance": 88.8
     },
     {
       "pliego": "PASCO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 825457917.0,
-      "certificado": 790443355.1600007,
-      "devengado": 731538720.4000002,
-      "saldo": 93919196.59999979,
-      "avance": 88.6
+      "pim": 825520306.0,
+      "certificado": 787331263.0900007,
+      "devengado": 732777812.5500009,
+      "saldo": 92742493.4499991,
+      "avance": 88.8
     },
     {
-      "pliego": "HUANUCO",
+      "pliego": "CAJAMARCA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 1956003756.0,
-      "certificado": 1864158781.7799962,
-      "devengado": 1720343844.160022,
-      "saldo": 235659911.83997798,
-      "avance": 88.0
+      "pim": 3439780206.0,
+      "certificado": 3354156807.5400004,
+      "devengado": 3051538469.2001038,
+      "saldo": 388241736.79989624,
+      "avance": 88.7
+    },
+    {
+      "pliego": "PIURA",
+      "tipo_id": 2,
+      "tipo_nombre": "PROYECTOS",
+      "pim": 1213265340.0,
+      "certificado": 1192574083.5900009,
+      "devengado": 1071212894.0899998,
+      "saldo": 142052445.9100002,
+      "avance": 88.3
     },
     {
       "pliego": "SAN MARTIN",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 632616330.0,
-      "certificado": 600220813.1199999,
-      "devengado": 556615438.8900003,
-      "saldo": 76000891.10999966,
+      "certificado": 600249499.92,
+      "devengado": 557099013.7600003,
+      "saldo": 75517316.23999965,
+      "avance": 88.1
+    },
+    {
+      "pliego": "HUANUCO",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 1956129756.0,
+      "certificado": 1867581249.4899962,
+      "devengado": 1721855495.6400218,
+      "saldo": 234274260.3599782,
       "avance": 88.0
     },
     {
-      "pliego": "AMAZONAS",
+      "pliego": "AYACUCHO",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 529750406.0,
-      "certificado": 522478853.45000005,
-      "devengado": 465654006.5199995,
-      "saldo": 64096399.480000496,
+      "pim": 900141841.0,
+      "certificado": 879836263.2600003,
+      "devengado": 791547245.4800006,
+      "saldo": 108594595.51999938,
       "avance": 87.9
     },
     {
-      "pliego": "PIURA",
-      "tipo_id": 2,
-      "tipo_nombre": "PROYECTOS",
-      "pim": 1213568705.0,
-      "certificado": 1193726050.290001,
-      "devengado": 1067029344.2399998,
-      "saldo": 146539360.76000023,
+      "pliego": "JUNIN",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 2810693365.0,
+      "certificado": 2682019881.910066,
+      "devengado": 2471336337.9301257,
+      "saldo": 339357027.0698743,
       "avance": 87.9
     },
     {
@@ -177,150 +187,130 @@
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 745423939.0,
-      "certificado": 714850213.5700003,
-      "devengado": 653530558.7899992,
-      "saldo": 91893380.21000075,
-      "avance": 87.7
+      "certificado": 712490627.9400003,
+      "devengado": 654552404.3899993,
+      "saldo": 90871534.61000073,
+      "avance": 87.8
     },
     {
       "pliego": "AYACUCHO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2031629258.0,
-      "certificado": 1948718963.030025,
-      "devengado": 1775251340.5500429,
-      "saldo": 256377917.44995713,
+      "certificado": 1927066443.1400254,
+      "devengado": 1776593670.5400426,
+      "saldo": 255035587.45995736,
       "avance": 87.4
-    },
-    {
-      "pliego": "JUNIN",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 2824873539.0,
-      "certificado": 2684989475.450067,
-      "devengado": 2468483348.9001226,
-      "saldo": 356390190.09987736,
-      "avance": 87.4
-    },
-    {
-      "pliego": "APURIMAC",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 1382074824.0,
-      "certificado": 1308930934.3900063,
-      "devengado": 1200570939.7000024,
-      "saldo": 181503884.29999757,
-      "avance": 86.9
     },
     {
       "pliego": "MADRE DE DIOS",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 215105399.0,
-      "certificado": 210293076.03999996,
-      "devengado": 186972516.6599997,
-      "saldo": 28132882.3400003,
-      "avance": 86.9
+      "certificado": 210377778.39,
+      "devengado": 187172762.68999967,
+      "saldo": 27932636.31000033,
+      "avance": 87.0
     },
     {
       "pliego": "PUNO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2724699982.0,
-      "certificado": 2656452553.1200013,
-      "devengado": 2366915566.9400716,
-      "saldo": 357784415.0599284,
+      "certificado": 2658839385.640002,
+      "devengado": 2371577299.500071,
+      "saldo": 353122682.49992895,
+      "avance": 87.0
+    },
+    {
+      "pliego": "APURIMAC",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 1382074824.0,
+      "certificado": 1309976739.8000064,
+      "devengado": 1201550491.5500026,
+      "saldo": 180524332.44999743,
       "avance": 86.9
     },
     {
       "pliego": "HUANCAVELICA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 1359066828.0,
-      "certificado": 1321218153.9200237,
-      "devengado": 1177484389.510026,
-      "saldo": 181582438.48997402,
-      "avance": 86.6
-    },
-    {
-      "pliego": "TUMBES",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 688854745.0,
-      "certificado": 658533336.1600001,
-      "devengado": 594208699.2899984,
-      "saldo": 94646045.71000159,
-      "avance": 86.3
+      "pim": 1359031828.0,
+      "certificado": 1321682975.5200245,
+      "devengado": 1179295371.7300262,
+      "saldo": 179736456.26997375,
+      "avance": 86.8
     },
     {
       "pliego": "TACNA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 820429985.0,
-      "certificado": 800631874.7599999,
-      "devengado": 707541337.4000041,
-      "saldo": 112888647.59999585,
-      "avance": 86.2
+      "certificado": 800900787.92,
+      "devengado": 710809424.5600039,
+      "saldo": 109620560.43999612,
+      "avance": 86.6
     },
     {
       "pliego": "TACNA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 490993639.0,
-      "certificado": 462568721.13000095,
-      "devengado": 423224266.9499995,
-      "saldo": 67769372.05000049,
+      "certificado": 462919824.910001,
+      "devengado": 423651005.1899995,
+      "saldo": 67342633.81000048,
+      "avance": 86.3
+    },
+    {
+      "pliego": "TUMBES",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 690183980.0,
+      "certificado": 667776855.22,
+      "devengado": 594676999.8299986,
+      "saldo": 95506980.17000139,
       "avance": 86.2
     },
     {
       "pliego": "PIURA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 3578062530.0,
-      "certificado": 3144415034.6300592,
-      "devengado": 3067556565.3600645,
-      "saldo": 510505964.6399355,
-      "avance": 85.7
-    },
-    {
-      "pliego": "LAMBAYEQUE",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 2034671762.0,
-      "certificado": 1992742329.72,
-      "devengado": 1738449361.159996,
-      "saldo": 296222400.84000397,
-      "avance": 85.4
+      "pim": 3578365895.0,
+      "certificado": 3146483568.0200586,
+      "devengado": 3070276885.4700646,
+      "saldo": 508089009.52993536,
+      "avance": 85.8
     },
     {
       "pliego": "CUSCO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 2812864553.0,
-      "certificado": 2629004932.8400145,
-      "devengado": 2400479254.730025,
-      "saldo": 412385298.2699752,
-      "avance": 85.3
-    },
-    {
-      "pliego": "MADRE DE DIOS",
-      "tipo_id": 3,
-      "tipo_nombre": "ACTIVIDADES",
-      "pim": 450242907.0,
-      "certificado": 431425729.6199991,
-      "devengado": 383919154.509996,
-      "saldo": 66323752.490004,
-      "avance": 85.3
+      "pim": 2812328500.0,
+      "certificado": 2619732381.160014,
+      "devengado": 2401998299.220024,
+      "saldo": 410330200.7799759,
+      "avance": 85.4
     },
     {
       "pliego": "LORETO",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 1109574140.0,
-      "certificado": 1014859314.5400003,
-      "devengado": 945608705.2400007,
-      "saldo": 163965434.75999928,
-      "avance": 85.2
+      "certificado": 1016351090.0800005,
+      "devengado": 947682687.2400011,
+      "saldo": 161891452.75999892,
+      "avance": 85.4
+    },
+    {
+      "pliego": "MADRE DE DIOS",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 450242907.0,
+      "certificado": 431717175.259999,
+      "devengado": 384256934.59999615,
+      "saldo": 65985972.40000385,
+      "avance": 85.3
     },
     {
       "pliego": "ICA",
@@ -328,38 +318,48 @@
       "tipo_nombre": "PROYECTOS",
       "pim": 583191944.0,
       "certificado": 550018451.0400001,
-      "devengado": 496165056.4599998,
-      "saldo": 87026887.5400002,
-      "avance": 85.1
+      "devengado": 496730669.4399998,
+      "saldo": 86461274.56000018,
+      "avance": 85.2
+    },
+    {
+      "pliego": "LAMBAYEQUE",
+      "tipo_id": 3,
+      "tipo_nombre": "ACTIVIDADES",
+      "pim": 2043480544.0,
+      "certificado": 1993736772.4700005,
+      "devengado": 1741043671.8099973,
+      "saldo": 302436872.1900027,
+      "avance": 85.2
     },
     {
       "pliego": "ANCASH",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 3045609454.0,
-      "certificado": 2667803258.520095,
-      "devengado": 2579714228.560124,
-      "saldo": 465895225.4398761,
-      "avance": 84.7
+      "certificado": 2675785769.2300935,
+      "devengado": 2587708547.6601205,
+      "saldo": 457900906.3398795,
+      "avance": 85.0
     },
     {
       "pliego": "AREQUIPA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 2487955185.0,
-      "certificado": 2232103251.650034,
-      "devengado": 2096583435.6500413,
-      "saldo": 391371749.34995866,
-      "avance": 84.3
+      "certificado": 2235083517.260034,
+      "devengado": 2100867290.9000413,
+      "saldo": 387087894.09995866,
+      "avance": 84.4
     },
     {
       "pliego": "LIMA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
-      "pim": 2040302940.0,
-      "certificado": 1853190029.0900192,
-      "devengado": 1715338024.4200368,
-      "saldo": 324964915.5799632,
+      "pim": 2040915813.0,
+      "certificado": 1853865511.560019,
+      "devengado": 1716526494.400037,
+      "saldo": 324389318.59996295,
       "avance": 84.1
     },
     {
@@ -367,69 +367,79 @@
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 668105658.0,
-      "certificado": 627068508.0299978,
-      "devengado": 560361210.1499972,
-      "saldo": 107744447.85000277,
-      "avance": 83.9
-    },
-    {
-      "pliego": "CUSCO",
-      "tipo_id": 2,
-      "tipo_nombre": "PROYECTOS",
-      "pim": 1236763744.0,
-      "certificado": 1190593197.3500006,
-      "devengado": 1027666943.5900002,
-      "saldo": 209096800.40999985,
-      "avance": 83.1
+      "certificado": 628356961.1499977,
+      "devengado": 561336352.2199972,
+      "saldo": 106769305.78000283,
+      "avance": 84.0
     },
     {
       "pliego": "MUNICIPALIDAD METROPOLITANA DE LIMA",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 29595294.0,
-      "certificado": 27414221.020000007,
-      "devengado": 24512232.78000002,
-      "saldo": 5083061.21999998,
-      "avance": 82.8
+      "certificado": 27635914.020000003,
+      "devengado": 24811827.920000028,
+      "saldo": 4783466.079999972,
+      "avance": 83.8
+    },
+    {
+      "pliego": "CUSCO",
+      "tipo_id": 2,
+      "tipo_nombre": "PROYECTOS",
+      "pim": 1237385738.0,
+      "certificado": 1192355927.7200007,
+      "devengado": 1028384785.1400001,
+      "saldo": 209000952.8599999,
+      "avance": 83.1
     },
     {
       "pliego": "LA LIBERTAD",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 3704293235.0,
-      "certificado": 3520493456.6800137,
-      "devengado": 3035461330.450205,
-      "saldo": 668831904.5497952,
-      "avance": 81.9
+      "certificado": 3521863052.2500157,
+      "devengado": 3040532429.150204,
+      "saldo": 663760805.8497958,
+      "avance": 82.1
+    },
+    {
+      "pliego": "APURIMAC",
+      "tipo_id": 2,
+      "tipo_nombre": "PROYECTOS",
+      "pim": 551300739.0,
+      "certificado": 516056171.2600007,
+      "devengado": 436999998.1500008,
+      "saldo": 114300740.84999919,
+      "avance": 79.3
     },
     {
       "pliego": "LA PROVINCIA CONSTITUCIONAL DEL CALLAO",
       "tipo_id": 3,
       "tipo_nombre": "ACTIVIDADES",
       "pim": 1820602769.0,
-      "certificado": 1649423737.9600003,
-      "devengado": 1434176630.330021,
-      "saldo": 386426138.6699791,
-      "avance": 78.8
+      "certificado": 1652029700.3799999,
+      "devengado": 1439166998.4200208,
+      "saldo": 381435770.5799792,
+      "avance": 79.0
     },
     {
-      "pliego": "APURIMAC",
+      "pliego": "MOQUEGUA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 543792731.0,
-      "certificado": 504632226.04000056,
-      "devengado": 424267814.970001,
-      "saldo": 119524916.02999902,
-      "avance": 78.0
+      "pim": 342712961.0,
+      "certificado": 325994407.3600009,
+      "devengado": 268324322.6300001,
+      "saldo": 74388638.36999989,
+      "avance": 78.3
     },
     {
       "pliego": "MUNICIPALIDAD METROPOLITANA DE LIMA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 58296055.0,
-      "certificado": 49773900.59000001,
-      "devengado": 44307176.27000001,
-      "saldo": 13988878.72999999,
+      "certificado": 49791900.59000001,
+      "devengado": 44333176.27000001,
+      "saldo": 13962878.72999999,
       "avance": 76.0
     },
     {
@@ -437,19 +447,19 @@
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 592760265.0,
-      "certificado": 573108774.6800008,
-      "devengado": 446917838.56000006,
-      "saldo": 145842426.43999994,
+      "certificado": 573290220.6700008,
+      "devengado": 447166106.5600002,
+      "saldo": 145594158.43999982,
       "avance": 75.4
     },
     {
-      "pliego": "MOQUEGUA",
+      "pliego": "LAMBAYEQUE",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 342712961.0,
-      "certificado": 325109496.73000085,
-      "devengado": 257633020.2400001,
-      "saldo": 85079940.7599999,
+      "pim": 752698774.0,
+      "certificado": 739215283.4499999,
+      "devengado": 566053203.4400003,
+      "saldo": 186645570.5599997,
       "avance": 75.2
     },
     {
@@ -457,90 +467,80 @@
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 1156565947.0,
-      "certificado": 1066842830.4400003,
-      "devengado": 859262952.31,
-      "saldo": 297302994.69000006,
-      "avance": 74.3
+      "certificado": 1068539709.0400002,
+      "devengado": 864239791.8699999,
+      "saldo": 292326155.1300001,
+      "avance": 74.7
     },
     {
-      "pliego": "LAMBAYEQUE",
+      "pliego": "TUMBES",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 761507556.0,
-      "certificado": 736942808.0,
-      "devengado": 542354680.9799998,
-      "saldo": 219152875.02000022,
-      "avance": 71.2
-    },
-    {
-      "pliego": "HUANUCO",
-      "tipo_id": 2,
-      "tipo_nombre": "PROYECTOS",
-      "pim": 485271509.0,
-      "certificado": 457896369.20000017,
-      "devengado": 344770438.80999994,
-      "saldo": 140501070.19000006,
-      "avance": 71.0
+      "pim": 127264109.0,
+      "certificado": 120618242.35999997,
+      "devengado": 90872261.16999997,
+      "saldo": 36391847.83000003,
+      "avance": 71.4
     },
     {
       "pliego": "LIMA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 576705887.0,
-      "certificado": 548292217.0699998,
-      "devengado": 404462033.29000026,
-      "saldo": 172243853.70999974,
-      "avance": 70.1
+      "pim": 576093014.0,
+      "certificado": 556871269.2999998,
+      "devengado": 404621868.5500001,
+      "saldo": 171471145.44999993,
+      "avance": 70.2
     },
     {
       "pliego": "PUNO",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 988238172.0,
-      "certificado": 949870852.089997,
-      "devengado": 688981497.6600003,
-      "saldo": 299256674.3399997,
-      "avance": 69.7
-    },
-    {
-      "pliego": "TUMBES",
-      "tipo_id": 2,
-      "tipo_nombre": "PROYECTOS",
-      "pim": 128593344.0,
-      "certificado": 120505637.35999997,
-      "devengado": 89361982.74999997,
-      "saldo": 39231361.25000003,
-      "avance": 69.5
+      "certificado": 950876231.4099971,
+      "devengado": 690688658.9500002,
+      "saldo": 297549513.04999983,
+      "avance": 69.9
     },
     {
       "pliego": "HUANCAVELICA",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
-      "pim": 284352689.0,
-      "certificado": 271323564.4499999,
-      "devengado": 187838383.88000005,
-      "saldo": 96514305.11999995,
-      "avance": 66.1
+      "pim": 284387689.0,
+      "certificado": 271558856.65999997,
+      "devengado": 197109020.43000007,
+      "saldo": 87278668.56999993,
+      "avance": 69.3
+    },
+    {
+      "pliego": "HUANUCO",
+      "tipo_id": 2,
+      "tipo_nombre": "PROYECTOS",
+      "pim": 485145509.0,
+      "certificado": 458328990.06,
+      "devengado": 313150112.91,
+      "saldo": 171995396.08999997,
+      "avance": 64.5
     },
     {
       "pliego": "PASCO",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 853676443.0,
-      "certificado": 792460407.25,
-      "devengado": 534342503.55999964,
-      "saldo": 319333939.44000036,
-      "avance": 62.6
+      "certificado": 789704064.4,
+      "devengado": 541406186.4199997,
+      "saldo": 312270256.5800003,
+      "avance": 63.4
     },
     {
       "pliego": "LA LIBERTAD",
       "tipo_id": 2,
       "tipo_nombre": "PROYECTOS",
       "pim": 983367214.0,
-      "certificado": 872208765.7399994,
-      "devengado": 595667526.6199993,
-      "saldo": 387699687.3800007,
-      "avance": 60.6
+      "certificado": 881943923.6399997,
+      "devengado": 605392836.6599988,
+      "saldo": 377974377.3400012,
+      "avance": 61.6
     },
     {
       "pliego": "LA PROVINCIA CONSTITUCIONAL DEL CALLAO",
@@ -548,9 +548,9 @@
       "tipo_nombre": "PROYECTOS",
       "pim": 248460990.0,
       "certificado": 220731860.75,
-      "devengado": 110915276.97999997,
-      "saldo": 137545713.02000004,
-      "avance": 44.6
+      "devengado": 112678604.31999998,
+      "saldo": 135782385.68,
+      "avance": 45.4
     },
     {
       "pliego": "MANCOMUNIDAD REGIONAL AMAZONICA",
